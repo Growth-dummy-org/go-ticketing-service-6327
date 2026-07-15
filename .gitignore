@@ -1,0 +1,4 @@
+/bin/
+*.exe
+ticketing
+.DS_Store
